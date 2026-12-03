@@ -12,7 +12,7 @@
 
 DKU Festival에서는 Express 백엔드 초기 구조와 관리자·공지·테이블 API 기반을 작업했습니다. 이후 게임 세션의 DB 저장과 Socket.IO 이벤트를 연동했고, 룰렛·핀볼 재접속 동기화와 핀볼 시뮬레이션의 서버 측 처리를 구현했습니다. [백엔드 기반](https://github.com/dkufestival/dkufestival/commit/b3b4e870951d1efa0fecb6a682bb7a1462fad5b1) · [게임 연동](https://github.com/dkufestival/dkufestival/commit/ea54267c06caf025f8ab125bce0df24dbca1937d) · [재접속 동기화](https://github.com/dkufestival/dkufestival/commit/904b1d5976a5b7db76ca4b385c9e82315c08a6e7) · [핀볼 시뮬레이션](https://github.com/dkufestival/dkufestival/commit/5f8609f5b8740ed6d64ee74db59459fa507a03c0)
 
-컴퓨터구조 과제에서는 단일 사이클 MIPS 기능 시뮬레이터, 5단계 파이프라인 에뮬레이터, LRU 데이터 캐시 시뮬레이터를 구현했습니다.
+컴퓨터구조 과제에서는 단일 사이클 MIPS 기능 시뮬레이터, 5단계 파이프라인 에뮬레이터, LRU 데이터 캐시 시뮬레이터를 구현했습니다. [MIPS 컴퓨터구조 포트폴리오](https://github.com/SeungJunO/MIPS)
 
 ## 기술 스택
 
